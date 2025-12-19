@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atıktan Umuda – 2026 Dilek Ağacı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Atıktan Umuda: 2026 Dilek Ağacı</h1>
+    <div class="subtitle">
+      Ege Üniversitesi Hemşirelik Fakültesi
+    </div>
+
+    <p>
+      Bu dijital alan, sağlık atıklarından üretilen dilek ağacının
+      çevresel farkındalık ve umut temelli hikâyesini desteklemek amacıyla oluşturulmuştur.
+    </p>
+
+    <textarea id="wish" placeholder="2026 için dileğini buraya yaz..."></textarea>
+    <button onclick="yorumla()">Dileğimi Yorumla</button>
+
+    <div id="result"></div>
+
+    <div class="footer">
+      © 2025 Ege Üniversitesi Hemşirelik Fakültesi
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

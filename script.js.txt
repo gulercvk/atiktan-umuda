@@ -1,0 +1,15 @@
+function yorumla() {
+  const wish = document.getElementById("wish").value;
+  const result = document.getElementById("result");
+
+  if (wish.trim() === "") {
+    result.style.display = "block";
+    result.innerHTML = "Lütfen 2026 yılına dair bir dilek yazınız.";
+    return;
+  }
+
+  result.style.display = "block";
+  result.innerHTML =
+    "Bu dilek, bireysel umutların yanı sıra toplumsal sorumluluk bilincini de yansıtmaktadır. " +
+    "Sağlık alanında çevreye duyarlı yaklaşımlar, sürdürülebilir bir gelecek için önem taşımaktadır.";
+}
